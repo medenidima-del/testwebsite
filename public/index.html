@@ -3,17 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Test website</title>
+<meta name="robots" content="noindex">
+<title>Dima Textile | Fabrics, garments and home textile</title>
+<meta name="description" content="Cotton-rich woven fabrics, garments and laminated home textile. Showroom in Barcelona, production in Istanbul.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-  :root { color-scheme: light dark; }
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center;
-         font-family: system-ui, sans-serif; text-align: center; padding: 1rem; }
+:root{--indigo:#17264d;--ink:#131722;--cloth:#f4f6f8;--white:#fff;--selvedge:#c42b3c;--weft:#8fa3c9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font:400 1.0625rem/1.65 Archivo,system-ui,sans-serif;background:var(--cloth);color:var(--ink)}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--selvedge);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+header{background:var(--white)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0}
+.logo{font-stretch:125%;font-weight:800;font-size:1.25rem;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:1.5rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+h1,h2,h3{line-height:1.08;font-stretch:118%}
+h1{font-size:clamp(2.6rem,7.5vw,5.8rem);font-weight:800;max-width:13ch}
+h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:1.25rem}
+h3{font-size:1.3rem;margin-bottom:.5rem}
+p{max-width:62ch}
+.twill{background-color:var(--indigo);background-image:repeating-linear-gradient(63deg,transparent 0 5px,rgba(143,163,201,.16) 5px 7px),repeating-linear-gradient(90deg,transparent 0 3px,rgba(0,0,0,.18) 3px 4px);color:var(--white)}
+.hero{padding:clamp(4rem,11vw,9rem) 0}
+.hero p{font-size:1.25rem;margin:1.75rem 0 2.25rem}
+.button{display:inline-block;background:var(--white);color:var(--indigo);padding:.85rem 1.4rem;font-weight:700;text-decoration:none}
+.selvedge{height:18px;background:linear-gradient(var(--white) 0 6px,var(--selvedge) 6px 10px,var(--white) 10px)}
+section{padding:clamp(3.5rem,8vw,6.5rem) 0}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:3rem}
+dl div{display:flex;justify-content:space-between;gap:1.5rem;padding:1rem 0;border-bottom:1px solid #ccd3de}
+dd{font-weight:700;text-align:right}
+.white{background:var(--white)}
+.ranges{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.5rem}
+.ranges li{border:1px solid #b9c2d3;padding:.4rem .9rem}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin-top:2rem}
+.swatches div{aspect-ratio:4/5;display:flex;align-items:flex-end}
+.swatches span{background:var(--white);padding:.4rem .7rem;font-weight:700;width:100%}
+.s1{background:repeating-linear-gradient(45deg,#2b4170 0 4px,#8fa3c9 4px 6px)}
+.s2{background:radial-gradient(circle,#f4f6f8 22%,transparent 24%) 0 0/28px 28px,#c42b3c}
+.s3{background:conic-gradient(#17264d 25%,#d9a441 0 50%,#17264d 0 75%,#d9a441 0) 0 0/44px 44px}
+.s4{background:repeating-radial-gradient(circle at 0 0,#2f6b5e 0 8px,#cfe0da 8px 14px)}
+footer{padding:4rem 0 2rem}
+footer .split{gap:2rem}
+footer small{display:block;margin-top:3rem;color:var(--weft)}
 </style>
 </head>
 <body>
+<header><div class="wrap">
+  <a class="logo" href="#">Dima Textile</a>
+  <nav aria-label="Main"><a href="#fabrics">Fabrics and garments</a><a href="#home">Home textile</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
-  <h1>It works</h1>
-  <p>This page was deployed from GitHub to Cloudflare.</p>
+<div class="twill hero"><div class="wrap">
+  <h1>Quality is not a coincidence</h1>
+  <p>Woven fabrics, garments and laminated home textile, made in Turkey and shown in Barcelona.</p>
+  <a class="button" href="mailto:info@dimatextile.com">Email our team</a>
+</div></div>
+<div class="selvedge" aria-hidden="true"></div>
+
+<section id="fabrics"><div class="wrap">
+  <div class="split">
+    <div>
+      <h2>Fabrics and garments</h2>
+      <p>Cotton-rich wovens for casual trousers and coats: twills, gabardines, sateens and ribs in cotton, polyester, Tencel, viscose and elastane.</p>
+      <ul class="ranges"><li>Women</li><li>Men</li><li>Girls</li><li>Boys</li><li>Babies</li><li>Denim</li><li>Women’s bags</li></ul>
+    </div>
+    <dl>
+      <div><dt>Fabric capacity per year</dt><dd>18,000,000 m</dd></div>
+      <div><dt>People in Turkey</dt><dd>200</dd></div>
+      <div><dt>In textile since</dt><dd>1997</dd></div>
+    </dl>
+  </div>
+  <h3 style="margin-top:3.5rem">Prints</h3>
+  <p>Indigo, animal, flower, geometric, ethnic, jacquard, flock, mini and cashmere.</p>
+  <div class="swatches" aria-hidden="true">
+    <div class="s1"><span>Indigo</span></div><div class="s2"><span>Mini</span></div><div class="s3"><span>Geometric</span></div><div class="s4"><span>Ethnic</span></div>
+  </div>
+</div></section>
+
+<section id="home" class="white"><div class="wrap split">
+  <div>
+    <h2>Home textile</h2>
+    <p>Our Istanbul lamination factory bonds PU and PVC membranes to terry, jersey and flannel fabrics. We supply chain stores, hospitals and hotels in Spain, France, Italy, Germany and the UK.</p>
+  </div>
+  <dl>
+    <div><dt>Laminated width</dt><dd>Up to 203 cm</dd></div>
+    <div><dt>Membranes</dt><dd>PU and PVC</dd></div>
+    <div><dt>Protection</dt><dd>Mattress protectors and covers</dd></div>
+    <div><dt>Bedding</dt><dd>Pillow and bolster cases</dd></div>
+  </dl>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>Your design, produced at scale</h2>
+  <p>We follow where trends are heading rather than chasing passing ones, and we turn tailor-made projects into mass production. Dima Import Export S.L. and Dima Lamination belong to a group of Turkish textile companies.</p>
+</div></section>
 </main>
+
+<footer id="contact" class="twill"><div class="wrap">
+  <h2>Come for a Turkish coffee</h2>
+  <p>Visit our office or our factory, with or without business in mind.</p>
+  <div class="split" style="margin-top:2.5rem">
+    <div><h3>Barcelona, Spain</h3><p>Main office, showroom and warehouse</p></div>
+    <div><h3>Istanbul, Turkey</h3><p>Göztepe Mah. Karanfil Cad. No: 68 -Z1, Bağcılar</p>
+    <p><a href="tel:+902124455453">+90 212 445 54 53</a><br><a href="mailto:info@dimatextile.com">info@dimatextile.com</a></p></div>
+  </div>
+  <small>© 2026 Dima Textile</small>
+</div></footer>
 </body>
 </html>
